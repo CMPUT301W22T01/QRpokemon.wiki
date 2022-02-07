@@ -1,6 +1,6 @@
 # Home
 
-Wiki home for Team 1
+Wiki home for QRpokemon (Team 1).
 
 Roles TBA
 
