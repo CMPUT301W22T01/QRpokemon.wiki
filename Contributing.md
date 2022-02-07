@@ -10,7 +10,7 @@ When adding a new feature, you should create a new topic branch (`git branch
 <yourFeature>` or `git checkout -b <yourFeature>`) to do your work in.
 This prevents your code from interfering with others' and isolates your code
 from other features you may be concurrently implementing.
-Create a [Pull Request](#Pull Requests) when you are finished.
+Create a [Pull Request](#Pull-Requests) when you are finished.
 
 ## Commits
 
