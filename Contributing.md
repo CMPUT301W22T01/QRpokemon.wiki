@@ -64,7 +64,7 @@ Here are the pull request guidelines for this project and some general tips:
       preference
 - **Do not remove your branch after your pull request has been accepted**
     - Whoever grades your work needs to see what you, and everyone you worked
-      with, has done
+      with, has done and this won't be visible if we squash the commits
 
 ### Pull Request Workflow
 
