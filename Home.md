@@ -2,8 +2,6 @@
 
 Wiki home for QRpokemon (Team 1).
 
-Roles TBA
-
 ## Members
 
 - mjhuang (MayoDuckPy)
@@ -12,3 +10,7 @@ Roles TBA
 - tieyang (Magicboy-Zhang)
 - xinran1 (xinran11)
 - shangyin (shangyingl)
+
+## Links
+
+[Storyboard](Storyboard)
