@@ -10,7 +10,3 @@ Wiki home for QRpokemon (Team 1).
 - tieyang (Magicboy-Zhang)
 - xinran1 (xinran11)
 - shangyin (shangyingl)
-
-## Links
-
-[Storyboard](Storyboard)
