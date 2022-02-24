@@ -20,12 +20,12 @@ work and see what changes have been made by others.
 Here are some good committing practices:
 
 - Keep commit messages **short** and **meaningful** so that everyone can easily
-  know what you've done
+  know what you've done.
 - Commits should be atomic so that you can rollback to a working previous state
-  if your new code breaks something
-- Committing frequently is better than not enough
+  if your new code breaks something.
+- Committing frequently is better than not enough.
 - Keep commit messages in the **present tense** (`Add featureA` instead of
-  `Added featureA`)
+  `Added featureA`).
 
 ### An Example Commit Message
 
@@ -54,17 +54,19 @@ Here are the pull request guidelines for this project and some general tips:
 
 - Write pull requests like emails; don't try to fit everything in the subject
   line
-- Unless you know what you're doing, use _Squash and Merge_ when merging to
-  `main`.
+- For **small features** or **hotfixes**, use _Squash and Merge_ when merging
+  to `main`.
     - This packs all the changes in your branch into one commit before
-      replaying it onto `main`
-    - A single feature commit will keep the history of `main` clean and allow
-      us to revert any bad or unnecessary features easily
+      replaying it onto `main`.
+    - A single commit will keep the history of `main` clean and allow us to
+      revert any bad or unnecessary features/fixes easily.
+    - On the flip side, the commits of larger features are important as it
+      documents many changes within `main` which we may need to revert.
     - Note: Whether a project will merge, squash, or rebase is the maintainers'
-      preference
-- **Do not remove your branch after your pull request has been accepted**
+      preference.
+- **Do not remove your branch after your pull request has been accepted**.
     - Whoever grades your work needs to see what you, and everyone you worked
-      with, has done and this won't be visible if we squash the commits
+      with, has done and this won't be visible when we squash the commits.
 
 ### Pull Request Workflow
 
