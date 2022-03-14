@@ -1,3 +1,3 @@
 # Storyboard
 
-![Storyboard for QRpokemon](activityDiagram.png)
+![Storyboard for QRpokemon](activityDiagram.webp)
