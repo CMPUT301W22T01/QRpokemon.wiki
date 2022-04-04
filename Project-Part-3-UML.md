@@ -1,3 +1,3 @@
 # Project Part 3 UML
 
-![UML Diagram](uml.webp)
+![UML Diagram](uml-part-3.webp)
